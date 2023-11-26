@@ -1,6 +1,11 @@
 ## 🗓️ Maandag 13/11/2023
 ## Interface inventory
 
+## Funda
+
+<img width="700" alt="282896878-bb9b5406-2b2f-411a-a0ee-0cdb4ee14f09" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/bc5d04bb-9cf1-4ff8-81ad-aca12b1f0d93">
+
+
 ## Feedback living styleguide
 
 ## Team Oba:
