@@ -3,5 +3,19 @@
 
 ## Feedback living styleguide
 
+Team Oba:
+
+Issues: https://github.com/yujing-student/look-and-feel-living-styleguide/issues/22
+
+<img width="600" alt="Scherm­afbeelding 2023-11-25 om 18 09 23" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/bc90abb1-2b41-4afd-a6cb-8b17f2f01b87">
+
+
+Team Funda:
+
+Issues: https://github.com/Naddybs/look-and-feel-living-styleguide/issues/5
+
+<img width="400" alt="Scherm­afbeelding 2023-11-26 om 23 34 44" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/eafa5d5e-474a-42da-9494-b7a89c2a0981">
+
+
 ## 🗓️ Vrijdag 24/11/2023
 ## Stand-up (coach moment)
