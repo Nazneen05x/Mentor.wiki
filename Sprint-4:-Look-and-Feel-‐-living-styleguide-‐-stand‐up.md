@@ -1,7 +1,7 @@
 ## 🗓️ Maandag 13/11/2023
 ## Interface inventory
 
-## Team Vini Mini (van mij team)
+## Team Vini Mini (mijn eigen team vorige jaar)
 
 <img width="650" alt="282896878-bb9b5406-2b2f-411a-a0ee-0cdb4ee14f09" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/2bc27931-c14c-406a-a252-9b32d39f87c7">
 
