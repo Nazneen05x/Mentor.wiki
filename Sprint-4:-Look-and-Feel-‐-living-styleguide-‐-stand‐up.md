@@ -3,14 +3,14 @@
 
 ## Feedback living styleguide
 
-Team Oba:
+## Team Oba:
 
 Issues: https://github.com/yujing-student/look-and-feel-living-styleguide/issues/22
 
 <img width="600" alt="Scherm­afbeelding 2023-11-25 om 18 09 23" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/bc90abb1-2b41-4afd-a6cb-8b17f2f01b87">
 
 
-Team Funda:
+## Team Funda:
 
 Issues: https://github.com/Naddybs/look-and-feel-living-styleguide/issues/5
 
