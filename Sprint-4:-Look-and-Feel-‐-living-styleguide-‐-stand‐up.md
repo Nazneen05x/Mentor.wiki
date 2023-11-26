@@ -7,6 +7,7 @@
 
 <img width="650" alt="282896878-bb9b5406-2b2f-411a-a0ee-0cdb4ee14f09" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/9481e6cd-e05f-4544-9fec-4a42d37aba66">
 
+## Eind resultaat
 
 
 ## Funda
