@@ -20,9 +20,9 @@ Verder heb ik mijn squadpage  en ideegeneratie laten zien die ik vorige jaar heb
 
 Ik heb meegeholpen om hun idee op papier te zetten, de vierde schets is van mij.
 
-<img width="700" alt="275567736-df7bd460-344c-40eb-aaae-206ee53a0ac9" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/368d432c-aaaf-4410-9a7e-ff047ad2f929">
+<img width="600" alt="275567736-df7bd460-344c-40eb-aaae-206ee53a0ac9" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/368d432c-aaaf-4410-9a7e-ff047ad2f929">
 
-<img width="700" alt="275567799-2b428e99-df7e-4b3c-9c04-223cd8866a99" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/b67e17f1-5081-49e6-b331-c7ea6f119438">
+<img width="600" alt="275567799-2b428e99-df7e-4b3c-9c04-223cd8866a99" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/b67e17f1-5081-49e6-b331-c7ea6f119438">
 
 
 
