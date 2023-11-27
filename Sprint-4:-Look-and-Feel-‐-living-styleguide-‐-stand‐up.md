@@ -36,3 +36,29 @@ Issues: https://github.com/Naddybs/look-and-feel-living-styleguide/issues/5
 
 ## 🗓️ Vrijdag 24/11/2023
 ## Stand-up (coach moment)
+
+Vandaag heb ik een stand-up gehouden met de hele squad 1D, per opdrachtgever groep ben ik langs gegaan en gevraagd, hoe het met hen gaat? hoe ging de deeltaken? en wat is de volgende stap voor de leertaak (opdrachtgever)?
+
+**Hoe gaat het met iedereen?**
+
+Elk team maakt het goed, ze zijn lekker bezig en ze weten wat ze moeten doen!
+
+**Deeltaken:**
+
+De eerstejaars hebben deze sprint twee deeltaken gemaakt: living styleguide en custom properties. Team oba had in het begin moeite met het maken van de living style guide omdat ze niet wisten hoe ze moesten beginnen en hoe ze de living styleguide moesten in delen, uiteindelijk is het hen gelukt om te maken. Verder bij de andere teams ging het maken van de living styleguide soepel. Het maken van de deeltaak custom properties ging bij elk team goed! 
+
+Ik kreeg de vraag wat er nu moet gebeuren met de living styleguide. Ik had aangeven dat wat ze hebben geïmplementeerd en afgesproken in de living styleguide nu gaan implementeren in de leertaak van deze sprint en de volgende sprints..
+
+Verder heb ik ook aangegeven dat ze vanaf nu custom properties moeten implementeren in hun leertaken.
+
+**Leertaken:**
+
+Elk team heeft de vorige sprint feedback gekregen van hun opdrachtgever, tijdens deze leertaak gaan ze de ontvangen feedback verwerken (bouwen) . Van alle teams heb ik hun code gezien + plus website, de codes die zijn geschreven zien er netjes uit!
+
+
+
+## Mappenstructuur:
+
+Einde van de dag had ik een stand-up met Nadira. Ik heb haar geholpen met mappenstructuur en hoe ze code moet clonen via github en dan verder gaan in die map en dan in die map in VScode files aanmaken.
+
+Nadia maakt voor elk sprint verschillende mappen aan.  Ze heeft dan in die mappen nog meer verschillende mappen. Ik heb samen met haar een map aangemaakt, we hebben die map de naam Github gegeven. Daarna heb ik haar laten zien hoe je dan code kloon naar die map en dan verder moet werken in VScode. 
