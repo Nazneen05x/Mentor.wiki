@@ -24,7 +24,7 @@ Ik heb meegeholpen om hun idee op papier te zetten, de vierde schets is van mij.
 
 <img width="500" alt="275567799-2b428e99-df7e-4b3c-9c04-223cd8866a99" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/b67e17f1-5081-49e6-b331-c7ea6f119438">
 
-## Sfeerfoto
+## Sfeer foto
 
 <img width="500" alt="275567799-2b428e99-df7e-4b3c-9c04-223cd8866a99" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/6aeee66e-e18b-45f4-8ba5-53f8a4c35a08">
 
