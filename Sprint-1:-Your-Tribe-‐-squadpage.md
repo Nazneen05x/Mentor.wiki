@@ -31,6 +31,8 @@ Ik heb meegeholpen om hun idee op papier te zetten, de vierde schets is van mij.
 
 ## 🗓️ Maandag 18/09/2023
 
+Vandaag hebben de eerstejaars les gehad over responsive design. De opdracht voor vandaag is om een break-down schets te maken van de squad page. 
+
 ## Break-down schets squadpage
 
 
