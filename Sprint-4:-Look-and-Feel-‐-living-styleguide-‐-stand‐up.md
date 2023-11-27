@@ -69,5 +69,5 @@ Nadia maakt voor elk sprint verschillende mappen aan.  Ze heeft dan in die mappe
 
 <img width="700" alt="Scherm­afbeelding 2023-11-27 om 14 45 06" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/57d991c4-6d20-4022-a78e-29adb91ff29f">
 
-<img width="500" alt="Scherm­afbeelding 2023-11-27 om 14 45 06" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/06785643-9ef9-43a6-b303-62ca6c0fffb4">
+<img width="400" alt="Scherm­afbeelding 2023-11-27 om 14 45 06" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/06785643-9ef9-43a6-b303-62ca6c0fffb4">
 
