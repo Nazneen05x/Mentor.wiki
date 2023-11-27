@@ -1,4 +1,6 @@
 ## 🗓️ Maandag 13/11/2023
+
+Deze week gaan de eerstejaars aan de slag met het maken van een living styleguide voor de opdrachtgever. Voordat ze beginnen met het ontwerpen en bouwen van de living styleguide moeten ze eerst een interface inventory maken. Ik heb team Oba en Funda geholpen met het realiseren van de interface inventory. Ik heb de interface inventory laten zien die ik samen met mijn team heb gemaakt vorige jaar en ik heb de living styleguide laten zien om inspiratie te geven hoe ze de interface inventory en living styleguide kunnen maken. 
 ## Interface inventory
 
 ## Team Vini Mini (mijn eigen team vorige jaar)
@@ -16,6 +18,8 @@
 
 
 ## Feedback living styleguide
+
+Ik heb feedback (compliment) gegeven op de living styleguide van Team Oba en Funda. 
 
 ## Team Oba:
 
