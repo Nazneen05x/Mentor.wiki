@@ -55,8 +55,6 @@ Verder heb ik ook aangegeven dat ze vanaf nu custom properties moeten implemente
 
 Elk team heeft de vorige sprint feedback gekregen van hun opdrachtgever, tijdens deze leertaak gaan ze de ontvangen feedback verwerken (bouwen) . Van alle teams heb ik hun code gezien + plus website, de codes die zijn geschreven zien er netjes uit!
 
-## Feedback Website (pagina) B-brain en Oba:
-
 
 ## Mappenstructuur:
 
