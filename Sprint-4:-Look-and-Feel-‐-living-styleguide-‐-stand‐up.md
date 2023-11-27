@@ -62,3 +62,5 @@ Elk team heeft de vorige sprint feedback gekregen van hun opdrachtgever, tijdens
 Einde van de dag had ik een stand-up met Nadira. Ik heb haar geholpen met mappenstructuur en hoe ze code moet clonen via github en dan verder gaan in die map en dan in die map in VScode files aanmaken.
 
 Nadia maakt voor elk sprint verschillende mappen aan.  Ze heeft dan in die mappen nog meer verschillende mappen. Ik heb samen met haar een map aangemaakt, we hebben die map de naam Github gegeven. Daarna heb ik haar laten zien hoe je dan code kloon naar die map en dan verder moet werken in VScode. 
+
+<img width="600" alt="Scherm­afbeelding 2023-11-25 om 18 09 23" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/7ae68ca6-ef2f-43f7-883f-32fe65fc5cfa">
