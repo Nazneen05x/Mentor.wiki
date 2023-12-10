@@ -23,4 +23,6 @@
 
 * [OniWithTheHoodie](https://github.com/OniWithTheHoodie/fix-the-flow-interactive-website/issues/3)
 
+<img width="600" alt="Scherm­afbeelding 2023-12-10 om 17 06 04" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/fc53c6b3-71a5-4067-ba6c-e16002201ec6">
+
 # WEEK #2 〰️
