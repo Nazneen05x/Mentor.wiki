@@ -21,4 +21,6 @@
 
 ### Lesley:
 
+* [OniWithTheHoodie](https://github.com/OniWithTheHoodie/fix-the-flow-interactive-website/issues/3)
+
 # WEEK #2 〰️
