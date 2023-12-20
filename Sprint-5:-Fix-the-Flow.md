@@ -40,7 +40,7 @@
 
 <img width="500" alt="Scherm­afbeelding 2023-12-20 om 13 03 21" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/12c89a94-307c-4bd8-a142-28ee21632737">
 
-<img width="500" alt="Scherm­afbeelding 2023-12-20 om 13 03 34" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/da634718-4a54-4d88-acce-20ab95df79f4">
+<img width="400" alt="Scherm­afbeelding 2023-12-20 om 13 03 34" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/da634718-4a54-4d88-acce-20ab95df79f4">
 
 
 
