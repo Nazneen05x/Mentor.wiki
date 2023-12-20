@@ -32,4 +32,11 @@
 
 ### Nadira
 
+[Naddybs](https://github.com/Naddybs/fix-the-flow-interactive-website/issues/4)
+
+### Antwoord op de code vraag:
+
+<img width="600" alt="Scherm­afbeelding 2023-12-20 om 13 08 45" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/0b962829-64af-4afc-9b03-70ca7fd0d393">
+
+
 # WEEK #2 〰️
