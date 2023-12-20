@@ -17,7 +17,8 @@
 
 [wingsvn](https://github.com/wingsvn/fix-the-flow-interactive-website/issues/11)
 
-<img width="480" alt="Scherm­afbeelding 2023-12-09 om 12 56 35" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/27674982-c888-4252-a64c-932af12a1636">
+<img width="500" alt="Scherm­afbeelding 2023-12-20 om 12 57 12" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/5d03a25a-6c1f-4aac-9ae1-225988731b26">
+
 
 ### Lesley:
 
