@@ -61,4 +61,4 @@
 
 ### Zero state
 
-![Image (1)](https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/79e45e55-79b7-400e-bd42-9fa43e3bab0c)
+<img width="400" alt="Scherm­afbeelding 2023-12-20 om 13 08 45" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/79e45e55-79b7-400e-bd42-9fa43e3bab0c">
