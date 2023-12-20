@@ -11,7 +11,8 @@
 [lisagjh](https://github.com/lisagjh/fix-the-flow-interactive-website/issues/7)
 
 
-<img width="480" alt="Scherm­afbeelding 2023-12-09 om 12 34 23" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/b2e4b6bf-2d20-413f-9f95-6f8358f05e60">
+<img width="500" alt="Scherm­afbeelding 2023-12-20 om 12 59 29" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/30974634-4b17-46cd-97db-ae8552bebff8">
+
 
 ### Wingsan:
 
