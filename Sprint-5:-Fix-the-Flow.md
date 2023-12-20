@@ -23,7 +23,8 @@
 
 [OniWithTheHoodie](https://github.com/OniWithTheHoodie/fix-the-flow-interactive-website/issues/3)
 
-<img width="500" alt="Scherm­afbeelding 2023-12-10 om 17 06 04" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/fc53c6b3-71a5-4067-ba6c-e16002201ec6">
+<img width="500" alt="Scherm­afbeelding 2023-12-20 om 09 36 41" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/fe534ec9-7c1b-4dc3-840d-a5df76cf224b">
+
 
 ### Extra
 
