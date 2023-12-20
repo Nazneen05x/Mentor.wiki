@@ -60,3 +60,5 @@
 `20-12-23`
 
 ### Zero state
+
+![Image (1)](https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/79e45e55-79b7-400e-bd42-9fa43e3bab0c)
