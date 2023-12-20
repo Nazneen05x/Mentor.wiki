@@ -1,9 +1,5 @@
 # WEEK #1 〰️
 
-
-
-
-
 `08-12-23`
 
 ### Code/Design-review - User Interaction - wireflow
@@ -50,3 +46,7 @@
 
 
 # WEEK #2 〰️
+
+`15-12-23`
+
+### User test
