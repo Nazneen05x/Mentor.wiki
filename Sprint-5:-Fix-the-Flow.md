@@ -64,7 +64,7 @@
 <img width="600" alt="Scherm­afbeelding 2024-01-11 om 10 13 39" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/595bd078-9652-4577-9672-b3a739ab9aae">
 
 
-<img width="600" alt="Scherm­afbeelding 2024-01-11 om 10 13 47" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/33df4ed3-8bcc-422a-8b8e-9d81eec9af75">
+<img width="700" alt="Scherm­afbeelding 2024-01-11 om 10 13 47" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/33df4ed3-8bcc-422a-8b8e-9d81eec9af75">
 
 
 
