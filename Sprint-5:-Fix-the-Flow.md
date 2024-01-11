@@ -55,6 +55,14 @@
 
 ### User test
 
+### Anne
+
+[Annevd](https://github.com/Annevd/fix-the-flow-interactive-website/issues/9)
+
+### Yujing
+
+[yujing-student](https://github.com/yujing-student/fix-the-flow-interactive-website/issues/8)
+
 # WEEK #3 〰️
 
 `20-12-23`
