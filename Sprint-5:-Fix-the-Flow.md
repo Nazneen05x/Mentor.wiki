@@ -63,6 +63,9 @@
 
 [yujing-student](https://github.com/yujing-student/fix-the-flow-interactive-website/issues/8)
 
+<img width="600" alt="Scherm­afbeelding 2024-01-11 om 10 10 40" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/a4dbbea2-4aa1-4df8-9f64-04d9c61d0afb">
+
+
 # WEEK #3 〰️
 
 `20-12-23`
