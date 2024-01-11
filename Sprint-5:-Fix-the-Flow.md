@@ -59,6 +59,12 @@
 
 [Annevd](https://github.com/Annevd/fix-the-flow-interactive-website/issues/9)
 
+<img width="600" alt="Scherm­afbeelding 2024-01-11 om 10 13 27" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/0a0a42e7-f844-48f3-9b7e-248b3ff367e5">
+
+<img width="600" alt="Scherm­afbeelding 2024-01-11 om 10 13 39" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/595bd078-9652-4577-9672-b3a739ab9aae">
+
+
+
 ### Yujing
 
 [yujing-student](https://github.com/yujing-student/fix-the-flow-interactive-website/issues/8)
