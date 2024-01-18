@@ -18,3 +18,5 @@ Ik heb uiteindelijk een visueel stappenplan voor haar gemaakt zodat ze later ter
 
 
 <img width="500" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/91593699-a1a5-4563-bb1e-c8aa23ee63b1">
+
+# Issues
