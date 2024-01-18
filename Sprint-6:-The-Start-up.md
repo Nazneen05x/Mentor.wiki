@@ -1,6 +1,6 @@
 # How to make a pull request? 📥
 
-Een van mijn leerling had hulp nodig met het maken van een pull request. Ik heb stap voor stap uitgelegd hoe je een pull request maakt en uiteindelijk samen met haar een voorbeeld draft pull request gemaakt voor de opdrachtgever, om haar code te checken. Ik heb haar gezegd om de stappen te schrijven in een word-document, voor als ze later om terug wilt kijken.
+Een van mijn leerling had hulp nodig met het maken van een pull request. Ik heb stap voor stap uitgelegd hoe je een pull request maakt en uiteindelijk samen met haar een voorbeeld draft pull request gemaakt voor de opdrachtgever, om haar code te checken. Ik heb haar gezegd om de stappen te schrijven in een word-document, voor als ze later terug wilt kijken en begrijpt wat ze aan het doen is.
 
 <img width="700" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/b610e54d-6408-4366-a489-e403627251b7">
 
