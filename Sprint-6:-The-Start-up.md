@@ -20,3 +20,13 @@ Ik heb uiteindelijk een visueel stappenplan voor haar gemaakt zodat ze later ter
 <img width="500" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/91593699-a1a5-4563-bb1e-c8aa23ee63b1">
 
 # 🗣️ Issues
+
+### Sammy (Samara)
+
+[SamaraFellaDina](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/issues/11)
+
+
+<img width="600" alt="Scherm­afbeelding 2024-01-18 om 20 53 27" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/eb10fd36-e823-421f-b01b-53041b970d76">
+
+
+<img width="600" alt="Scherm­afbeelding 2024-01-18 om 20 53 38" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/9866f47c-0186-4214-8293-10bb8d492454">
