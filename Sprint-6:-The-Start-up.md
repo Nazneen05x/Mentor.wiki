@@ -5,3 +5,7 @@ Een van mijn leerling had hulp nodig met het maken van een pull request. Ik heb 
 <img width="700" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/b610e54d-6408-4366-a489-e403627251b7">
 
 
+## Gesprek tussen leerling over draft pull request
+
+
+<img width="500" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/91593699-a1a5-4563-bb1e-c8aa23ee63b1">
