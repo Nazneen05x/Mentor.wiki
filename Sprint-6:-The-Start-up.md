@@ -34,6 +34,21 @@ Ik heb uiteindelijk een visueel stappenplan voor haar gemaakt zodat ze later ter
 
 [lisagjh](https://github.com/lisagjh/the-startup/issues/18)
 
+<img width="500" alt="Scherm­afbeelding 2024-01-18 om 21 02 14" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/49479a0f-5f57-49cd-aed3-17b9595173f3">
+
+<img width="500" alt="Scherm­afbeelding 2024-01-18 om 21 05 39" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/45f4429c-a330-4c35-8a32-80206f240c43">
+
+
+
 ### Nadira
 
 [Naddybs](https://github.com/Naddybs/the-startup-responsive-interactieve-website/issues/11)
+
+<img width="500" alt="Scherm­afbeelding 2024-01-18 om 21 03 18" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/3abeabf0-19d6-4af4-a570-ff56a98d1c2a">
+
+<img width="500" alt="Scherm­afbeelding 2024-01-18 om 21 03 29" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/c971ea8e-9cfc-4db6-96fb-bfd5cd86ac9f">
+
+
+<img width="500" alt="Scherm­afbeelding 2024-01-18 om 21 03 38" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/2898a4a5-497f-4ca4-9260-b61842d9a392">
+
+
