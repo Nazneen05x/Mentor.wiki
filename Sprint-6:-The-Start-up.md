@@ -4,6 +4,12 @@ Een van mijn leerling had hulp nodig met het maken van een pull request. Ik heb 
 
 <img width="700" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/b610e54d-6408-4366-a489-e403627251b7">
 
+## Stappenplan pull request
+
+Ik heb uiteindelijk een visueel stappenplan voor haar gemaakt zodat ze later terug kan kijken.
+
+<img width="700" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/7a3af6bc-e072-4446-99c7-75cc5c3e126b">
+
 
 ## Gesprek tussen leerling over draft pull request
 
