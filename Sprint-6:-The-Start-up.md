@@ -21,6 +21,8 @@ Ik heb uiteindelijk een visueel stappenplan voor haar gemaakt zodat ze later ter
 
 # 🗣️ Issues
 
+Issues die ik heb geschreven voor de leerlingen (studenten).
+
 ### Sammy (Samara)
 
 [SamaraFellaDina](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/issues/11)
