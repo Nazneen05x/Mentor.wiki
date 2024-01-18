@@ -30,4 +30,10 @@ Ik heb uiteindelijk een visueel stappenplan voor haar gemaakt zodat ze later ter
 
 <img width="500" alt="Scherm­afbeelding 2024-01-18 om 20 53 38" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/d8cfe141-4600-490f-b398-adec4b316d7e">
 
+### Lisa
 
+[lisagjh](https://github.com/lisagjh/the-startup/issues/18)
+
+### Nadira
+
+[Naddybs](https://github.com/Naddybs/the-startup-responsive-interactieve-website/issues/11)
