@@ -8,7 +8,10 @@ Een van mijn leerling had hulp nodig met het maken van een pull request. Ik heb 
 
 Ik heb uiteindelijk een visueel stappenplan voor haar gemaakt zodat ze later terug kan kijken.
 
-<img width="500" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/7a3af6bc-e072-4446-99c7-75cc5c3e126b">
+<img width="400" alt="Scherm­afbeelding 2024-01-18 om 20 27 59" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/7a3af6bc-e072-4446-99c7-75cc5c3e126b">
+
+<img width="600" alt="Scherm­afbeelding 2024-01-18 om 20 43 42" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/3711bb5e-bfc2-41c4-9ab4-d8e0f30492c2">
+
 
 
 ## Gesprek tussen leerling over draft pull request
