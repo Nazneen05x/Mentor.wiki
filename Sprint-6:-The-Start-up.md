@@ -54,3 +54,14 @@ Issues die ik heb geschreven voor de leerlingen (studenten).
 <img width="500" alt="Scherm­afbeelding 2024-01-18 om 21 03 38" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/2898a4a5-497f-4ca4-9260-b61842d9a392">
 
 ## Usertest 🫂
+
+### Ryan:
+
+[Ryank2004](https://github.com/Ryank2004/the-startup-responsive-interactieve-website/wiki/Testen)
+
+<img width="600" alt="Scherm­afbeelding 2024-01-19 om 15 13 00" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/54c299fe-50f4-4990-82fb-9fef2851020e">
+
+
+### Nadira:
+
+
