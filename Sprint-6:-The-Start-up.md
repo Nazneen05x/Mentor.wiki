@@ -61,6 +61,9 @@ Issues die ik heb geschreven voor de leerlingen (studenten).
 
 <img width="600" alt="Scherm­afbeelding 2024-01-19 om 15 13 00" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/54c299fe-50f4-4990-82fb-9fef2851020e">
 
+<img width="1248" alt="Scherm­afbeelding 2024-01-19 om 15 29 42" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/7991a00b-9726-4cd1-9fb3-d3abba9d72dd">
+
+
 
 ### Nadira:
 
