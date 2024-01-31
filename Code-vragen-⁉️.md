@@ -13,3 +13,9 @@ Issues: https://github.com/Naddybs/look-and-feel-living-styleguide/issues/5
 <img width="700" alt="Scherm­afbeelding 2023-11-26 om 23 34 44" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/50f94637-b2a4-4294-81f8-5eece556e1cf">
 
 ---
+
+### Lisa:
+
+[lisagjh](https://github.com/lisagjh/fix-the-flow-interactive-website/issues/7)
+
+<img width="600" alt="Scherm­afbeelding 2023-12-20 om 12 59 29" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/30974634-4b17-46cd-97db-ae8552bebff8">
