@@ -25,3 +25,17 @@ Issues: https://github.com/Naddybs/look-and-feel-living-styleguide/issues/5
 [wingsvn](https://github.com/wingsvn/fix-the-flow-interactive-website/issues/11)
 
 <img width="500" alt="Scherm­afbeelding 2023-12-20 om 12 57 12" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/5d03a25a-6c1f-4aac-9ae1-225988731b26">
+
+### Nadira
+
+[Naddybs](https://github.com/Naddybs/fix-the-flow-interactive-website/issues/4)
+
+<img width="500" alt="Scherm­afbeelding 2023-12-20 om 13 03 21" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/12c89a94-307c-4bd8-a142-28ee21632737">
+
+<img width="500" alt="Scherm­afbeelding 2023-12-20 om 13 03 34" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/da634718-4a54-4d88-acce-20ab95df79f4">
+
+
+
+### Antwoord op de code vraag:
+
+<img width="600" alt="Scherm­afbeelding 2023-12-20 om 13 08 45" src="https://github.com/Nazneen05x/your-tribe-for-life-team-lead/assets/112861261/0b962829-64af-4afc-9b03-70ca7fd0d393">
