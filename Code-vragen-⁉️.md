@@ -8,4 +8,3 @@ Issues: https://github.com/Naddybs/look-and-feel-living-styleguide/issues/5
 
 ## Sprint 5: Fix the Flow
 
-## Sprint 6: The Start up
